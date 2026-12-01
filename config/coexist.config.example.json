@@ -1,0 +1,16 @@
+{
+  "vpnDomain": "vpn.example.edu.cn",
+  "vpnGatewayIps": [],
+  "intranetDomains": [
+    "example.edu.cn"
+  ],
+  "socksHost": "127.0.0.1",
+  "socksPort": 21080,
+  "proxyName": "Campus-VPN-SOCKS",
+  "groupName": "Campus-Intranet",
+  "directProcesses": [
+    "zju-connect.exe",
+    "EZ4Connect.exe"
+  ],
+  "clashVergeDataDir": ""
+}

@@ -1,0 +1,10 @@
+# Local personal configurations (never commit personal VPN/campus details or tokens)
+coexist.config.json
+config/coexist.config.json
+*.local.json
+
+# Backups and temporary files
+*.bak
+*.log
+.DS_Store
+Thumbs.db
